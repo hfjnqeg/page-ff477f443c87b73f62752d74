@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c.qepcbrp.cn/sitemap.xml
